@@ -17,10 +17,16 @@
             @for(elem of listaItens; track elem.idProduto){
 
                 <div class="div-item">
-                    <input type="checkbox" [checked]="elem.statusSelecionado"> &nbsp; &nbsp;
 
+                    
+                  <input type="checkbox" [checked]="elem.statusSelecionado"  (change)="alterarStatus(elem)"> &nbsp; &nbsp;
+
+                  <span [class.riscado]="elem.statusSelecionado">
+                
                     {{elem.idProduto}} - {{elem.descricaoProduto}} R$
-                     {{elem.valorUnitario}}
+                    {{elem.valorUnitario}}
+                
+                </span>
 
                 </div>
 

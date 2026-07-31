@@ -89,3 +89,7 @@ button:hover {
     font-size: 1.3em;
     
 }
+
+.riscado {
+    text-decoration: line-through;
+}

@@ -38,4 +38,10 @@ export class ListaProdutos {
     console.log(this.listaItens);
   }
   
+  alterarStatus(item: Item) {
+    item.statusSelecionado = !item.statusSelecionado
+  }
+
+
+
 }
