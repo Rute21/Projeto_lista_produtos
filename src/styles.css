@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box ;
+    font-family:Libertinus Math;
+}
+
+:root{
+
+    --cor-principal: #a9ddbc;
+  --cor-secundaria: #9dc464;
+  --cor-fundo: #5b6960;
+  --cor-texto: #0f4624;
+      
+}
+
+body{
+    margin: 20px;
+}

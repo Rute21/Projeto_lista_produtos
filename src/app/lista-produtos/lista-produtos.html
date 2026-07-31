@@ -1,0 +1,34 @@
+<div id="div-form">
+    <h3>LISTA PRODUTOS</h3>
+
+    <form id="formulario">
+        <label for="descricao">Descrição Produto:</label>
+        <input type="text" name="descricao" id="descricao" [(ngModel)] = "descricao_produto">
+        
+        <label for="valor">Valor:</label>
+        <input type="number" name="valor" id="valor" [(ngModel)] = "valor_unitario">
+
+        <button type="button" id="btnAdd" (click)="addItem()">Adicionar</button>
+        <button type="button" id="limpar"(click)="limparTudo()">Limpar Tudo</button>
+    </form>
+   
+         <div id="div-lista">
+
+            @for(elem of listaItens; track elem.idProduto){
+
+                <div class="div-item">
+                    <input type="checkbox" [checked]="elem.statusSelecionado"> &nbsp; &nbsp;
+
+                    {{elem.idProduto}} - {{elem.descricaoProduto}} R$
+                     {{elem.valorUnitario}}
+
+                </div>
+
+            }@empty{
+                <div class="div-item"> Nenhum Produtos na lista</div>
+            }
+          
+            
+         </div>
+
+</div>
